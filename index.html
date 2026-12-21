@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jhankaar — Bangles that sing with every move</title>
+<meta name="description" content="Jhankaar handcrafted bangles in cherry red and gold. Bridal, festive and everyday sets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cherry:#9b0e2e;--cherry2:#c1123f;--deep:#4a0518;--gold:#c9973f;--gold2:#e8c87a;--ivory:#fdf6ec;--ink:#2b1218;--mut:#7a5a60;--line:rgba(155,14,46,.14)}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ivory);color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.08}
+nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(253,246,236,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:28px;color:var(--cherry)}
+.logo span{color:var(--gold)}
+.links{display:flex;gap:32px;font-size:15px;font-weight:500;color:var(--mut)}
+.links a:hover{color:var(--cherry)}
+.btn{display:inline-block;padding:13px 28px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn-p{background:linear-gradient(120deg,var(--cherry2),var(--cherry));color:#fff;box-shadow:0 12px 30px rgba(155,14,46,.35)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(155,14,46,.45)}
+.btn-g{border-color:var(--line);color:var(--cherry);background:#fff}
+.hero{position:relative;padding:150px 0 90px;background:radial-gradient(900px 520px at 85% 10%,rgba(193,18,63,.16),transparent 60%),radial-gradient(700px 500px at 5% 90%,rgba(201,151,63,.18),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold);margin-bottom:18px}
+.hero h1{font-size:clamp(42px,6vw,68px);color:var(--deep)}
+.hero h1 em{font-style:italic;color:var(--cherry2)}
+.hero p{margin:22px 0 32px;font-size:18px;line-height:1.65;color:var(--mut);max-width:520px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;margin-top:40px;flex-wrap:wrap}
+.trust div b{display:block;font-family:Fraunces,serif;font-size:22px;color:var(--cherry)}
+.trust div span{font-size:13px;color:var(--mut)}
+.stage{position:relative;display:flex;justify-content:center}
+.bangles{position:relative;width:min(430px,88vw);aspect-ratio:1}
+.ring{position:absolute;border-radius:50%;border-style:solid;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 18px 34px rgba(74,5,24,.22)}
+.r1{inset:4%;border-width:26px;border-color:var(--cherry2)}
+.r2{inset:15%;border-width:18px;border-color:var(--gold)}
+.r3{inset:25%;border-width:30px;border-color:var(--cherry)}
+.r4{inset:38%;border-width:14px;border-color:var(--gold2)}
+.r5{inset:47%;border-width:20px;border-color:#e0456f}
+.gem{position:absolute;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--gold2) 55%,var(--gold));box-shadow:0 3px 8px rgba(74,5,24,.35)}
+.chip{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:13px;font-weight:600;color:var(--cherry);box-shadow:0 14px 30px rgba(74,5,24,.14)}
+.chip small{display:block;color:var(--mut);font-weight:500}
+.chip-a{top:6%;left:-4%}.chip-b{bottom:8%;right:-2%}
+section{padding:84px 0}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);color:var(--deep)}
+.sec-head p{margin-top:14px;color:var(--mut);line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(74,5,24,.13)}
+.mini{height:170px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;position:relative;overflow:hidden}
+.mini .ring{position:relative;inset:auto}
+.m-cherry{background:linear-gradient(140deg,#fbe3ea,#f6c9d6)}
+.m-gold{background:linear-gradient(140deg,#fbf0d8,#f3dfae)}
+.m-deep{background:linear-gradient(140deg,#5c0a22,#9b0e2e)}
+.card h3{font-size:22px;color:var(--deep)}
+.card p{margin:10px 0 18px;color:var(--mut);line-height:1.6;font-size:15px}
+.card a{font-weight:600;color:var(--cherry2);font-size:15px}
+.band{background:linear-gradient(130deg,var(--deep),var(--cherry));color:#fff;border-radius:28px;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.band h2{font-size:clamp(28px,3.6vw,40px)}
+.band p{margin-top:14px;line-height:1.7;color:rgba(255,255,255,.82)}
+.sizebox{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:28px}
+.sizebox label{font-size:14px;font-weight:600}
+.sizebox input{width:100%;margin:14px 0;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-size:16px}
+.sizebox input::placeholder{color:rgba(255,255,255,.55)}
+#sizeOut{font-family:Fraunces,serif;font-size:24px;color:var(--gold2);min-height:32px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{padding:28px;border-left:3px solid var(--gold);background:#fff;border-radius:0 18px 18px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step b{font-family:Fraunces,serif;font-size:20px;color:var(--cherry)}
+.step p{margin-top:10px;color:var(--mut);line-height:1.65;font-size:15px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:14px}
+.faq summary{font-weight:600;cursor:pointer;color:var(--deep)}
+.faq p{margin-top:12px;color:var(--mut);line-height:1.65}
+.enquiry{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 24px 50px rgba(74,5,24,.1)}
+form label{display:block;font-size:14px;font-weight:600;margin:18px 0 8px}
+form label:first-child{margin-top:0}
+form input,form select,form textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:15px;background:var(--ivory)}
+form button{width:100%;margin-top:24px}
+#formMsg{margin-top:16px;font-size:15px;line-height:1.6;display:none}
+footer{background:var(--deep);color:rgba(255,255,255,.75);padding:44px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .logo{color:#fff}
+@media(max-width:860px){.hero-grid,.band,.enquiry{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.links{display:none}.band{padding:34px 26px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin">
+  <a class="logo" href="#">Jhankaar<span>.</span></a>
+  <div class="links"><a href="#collections">Collections</a><a href="#size">Size guide</a><a href="#how">How to order</a><a href="#faq">FAQ</a></div>
+  <a class="btn btn-p" href="#enquiry">Enquire</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Handcrafted bangles</div>
+    <h1>The sound of <em>celebration</em>, on your wrist.</h1>
+    <p>Jhankaar bangles in signature cherry red and gold — bridal sets, festive stacks and everyday pieces, made to be heard as much as seen.</p>
+    <div class="hero-cta"><a class="btn btn-p" href="#collections">See collections</a><a class="btn btn-g" href="#size">Find my size</a></div>
+    <div class="trust">
+      <div><b>Cherry red</b><span>signature colour</span></div>
+      <div><b>Hand-finished</b><span>every single set</span></div>
+      <div><b>Custom sizes</b><span>made to fit you</span></div>
+    </div>
+  </div>
+  <div class="stage"><div class="bangles" aria-hidden="true">
+    <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="ring r4"></div><div class="ring r5"></div>
+    <div class="gem" style="top:3%;left:47%"></div><div class="gem" style="bottom:9%;left:12%"></div><div class="gem" style="top:38%;right:2%"></div>
+    <div class="chip chip-a">Bridal sets<small>cherry red + gold</small></div>
+    <div class="chip chip-b">Made to order<small>your size, your stack</small></div>
+  </div></div>
+</div></header>
+
+<section id="collections"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">Collections</div><h2>Pick your stack</h2><p>Three starting points — every set can be customised in colour, count and size. Your own design photos will feature here.</p></div>
+  <div class="grid">
+    <article class="card"><div class="mini m-cherry"><div class="ring" style="width:120px;height:120px;border-width:20px;border-color:var(--cherry2)"></div></div><h3>Bridal Cherry</h3><p>Deep cherry red with gold accents — the classic bridal stack, finished by hand.</p><a href="#enquiry">Enquire about this set →</a></article>
+    <article class="card"><div class="mini m-gold"><div class="ring" style="width:120px;height:120px;border-width:16px;border-color:var(--gold)"></div></div><h3>Festive Gold</h3><p>Warm gold tones for festivals and family functions, light enough for all day.</p><a href="#enquiry">Enquire about this set →</a></article>
+    <article class="card"><div class="mini m-deep"><div class="ring" style="width:120px;height:120px;border-width:24px;border-color:#e0456f"></div></div><h3>Everyday Jhankaar</h3><p>Simple, sturdy daily-wear bangles with that soft signature sound.</p><a href="#enquiry">Enquire about this set →</a></article>
+  </div>
+</div></section>
+
+<section id="size" style="padding-top:0"><div class="wrap"><div class="band">
+  <div><div class="eyebrow" style="color:var(--gold2)">Size guide</div><h2>No more guessing your bangle size</h2><p>Measure around the widest part of your hand (thumb tucked in) with a tape or thread, enter it here, and we will suggest your Jhankaar size.</p></div>
+  <div class="sizebox">
+    <label for="handCm">Hand circumference (cm)</label>
+    <input id="handCm" type="number" step="0.1" min="10" max="30" placeholder="e.g. 19.5">
+    <div id="sizeOut">Your size will appear here</div>
+  </div>
+</div></div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">How to order</div><h2>Simple, personal, made for you</h2></div>
+  <div class="steps">
+    <div class="step"><b>1. Choose a set</b><p>Pick a collection above, or share a design photo you love.</p></div>
+    <div class="step"><b>2. Confirm your size</b><p>Use the size guide, or tell us your usual bangle size — we will match it.</p></div>
+    <div class="step"><b>3. We make &amp; send</b><p>Your set is hand-finished to order and packed safely for delivery.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" class="faq" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div class="eyebrow">FAQ</div><h2>Good questions</h2></div>
+  <details><summary>Can I get a custom colour or design?</summary><p>Yes — share a photo or describe what you want in the enquiry form, and we will confirm what is possible before making anything.</p></details>
+  <details><summary>What if the size does not fit?</summary><p>Tell us within a few days of delivery and we will help with an exchange for the right size, subject to the set being unworn.</p></details>
+  <details><summary>How do I pay?</summary><p>Payment details are shared personally when you enquire, once your set and size are confirmed.</p></details>
+</div></section>
+
+<section id="enquiry" style="padding-top:0"><div class="wrap enquiry">
+  <div><div class="eyebrow">Enquire</div><h2 style="font-size:clamp(30px,4vw,44px);color:var(--deep)">Tell us what you are dreaming of</h2><p style="margin-top:16px;color:var(--mut);line-height:1.7">Bridal set, festive stack or a custom design — send the form and Jhankaar will reply personally with options and pricing.</p></div>
+  <form id="enqForm" novalidate>
+    <label for="fName">Your name</label><input id="fName" required placeholder="Full name">
+    <label for="fPhone">Phone / WhatsApp</label><input id="fPhone" required placeholder="10-digit mobile number">
+    <label for="fSet">I am interested in</label>
+    <select id="fSet"><option>Bridal Cherry</option><option>Festive Gold</option><option>Everyday Jhankaar</option><option>Custom design</option></select>
+    <label for="fMsg">Anything else?</label><textarea id="fMsg" rows="3" placeholder="Size, colour, occasion, date needed…"></textarea>
+    <button class="btn btn-p" type="submit">Send enquiry</button>
+    <div id="formMsg" role="status"></div>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><span class="logo">Jhankaar<span>.</span></span><span>Handcrafted bangles · Cherry red &amp; gold</span><span>Demo homepage by Web Wala</span></div></footer>
+
+<script>
+const hand=document.getElementById('handCm'),out=document.getElementById('sizeOut');
+hand.addEventListener('input',()=>{
+  const cm=parseFloat(hand.value);
+  if(!cm||cm<10||cm>30){out.textContent='Your size will appear here';return;}
+  const dia=(cm/Math.PI)+0.4; // inner diameter cm incl. ease
+  const sizes=[[5.71,'2.2'],[6.03,'2.4'],[6.35,'2.6'],[6.67,'2.8'],[6.99,'2.10']];
+  let best=sizes[sizes.length-1];
+  for(const s of sizes){if(dia<=s[0]){best=s;break;}}
+  out.textContent='Suggested size: '+best[1]+'  (inner diameter ≈ '+best[0].toFixed(2)+' cm)';
+});
+document.getElementById('enqForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('fName').value.trim();
+  const phone=document.getElementById('fPhone').value.replace(/\D/g,'');
+  const msg=document.getElementById('formMsg');msg.style.display='block';
+  if(!name||phone.length<10){msg.style.color='#9b0e2e';msg.textContent='Please add your name and a valid 10-digit phone number.';return;}
+  msg.style.color='#1c7a3d';
+  msg.textContent='Thank you, '+name.split(' ')[0]+'! Your enquiry for '+document.getElementById('fSet').value+' is noted — Jhankaar will reply on your number shortly.';
+  e.target.reset();
+});
+</script>
+</body>
+</html>
